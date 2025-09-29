@@ -6,8 +6,8 @@
          http://citationstyles.org/downloads/specification/csl.xsd">
   <info>
     <title>Nematology Brill – Custom Harvard</title>
-    <id>http://www.example.org/styles/nematology-brill</id>
-    <link href="http://www.example.org/styles/nematology-brill" rel="self"/>
+    <id>http://www.zotero.org/styles/nematology-brill</id>
+    <link href="http://www.zotero.org/styles/nematology-brill" rel="self"/>
     <author>
       <name>Custom style</name>
     </author>
@@ -38,11 +38,13 @@
     </sort>
     <layout hanging-indent="true" line-spacing="1.5">
       <text variable="author" suffix=". "/>
-      <text variable="issued" prefix="(" suffix="). "/>
+      <date variable="issued">
+        <date-part name="year"/>
+      </date>
       <text variable="title" suffix=". "/>
       <group delimiter=". ">
         <text variable="container-title" font-style="italic"/>
-        <text variable="volume" font-weight="bold"/>
+        <text variable="volume"/>
         <text variable="issue" prefix="(" suffix=")"/>
         <text variable="page" prefix=": "/>
       </group>
